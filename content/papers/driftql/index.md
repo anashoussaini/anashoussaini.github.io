@@ -1,7 +1,7 @@
 ---
 title: "Drift Q-Learning"
 date: 2026-05-29
-weight: 1
+weight: 2
 authors: ["Anas Houssaini*", "Mohamad H. Danesh*", "Amin Abyaneh", "Scott Fujimoto", "Hsiu-Chin Lin", "David Meger"]
 venue: "NeurIPS 2026"
 tags: ["offline RL", "reinforcement learning"]

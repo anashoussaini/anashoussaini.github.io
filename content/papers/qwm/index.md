@@ -1,7 +1,7 @@
 ---
 title: "Morphology-Conditioned World Model for Cross-Embodiment Quadrupedal Locomotion"
 date: 2026-04-09
-weight: 2          # paper-list order: right after DriftQL (weight 1)
+weight: 3          # paper-list order: Dex-S0 (1), DriftQL (2), QWM (3)
 layout: "project"  # full project page: the content below brings its own hero, figures and styles
 authors: ["Mohamad H. Danesh", "Chenhao Li", "Amin Abyaneh", "Anas Houssaini", "Kirsty Ellis", "Glen Berseth", "Marco Hutter", "Hsiu-Chin Lin"]
 venue: "CoRL 2026"
