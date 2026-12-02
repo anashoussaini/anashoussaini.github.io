@@ -6,7 +6,7 @@ authors: ["Anas Houssaini", "Francois Hogan", "Kenneth Shaw", "Mustafa Mukadam",
 venue: "Preprint"
 tags: ["dexterous manipulation", "robot learning", "agentic models"]
 description: "Dex-S0: a System 0 for dexterity. An agent sends a skill and a rough hand motion; Dex-S0 reads the wrist depth image and turns it into a precise grasp."
-summary: "Dex-S0 is a general dexterous controller: an agentic model, a learned policy or a person sends a skill and two rough hand poses, and Dex-S0 turns them into precise wrist and finger actions from local wrist depth, trained only on robot play data. With GPT-6 Astra and Claude Opus, it raises success from 48% to 88% on pick-and-place and from 3% to 63% on tool use in simulation, and is evaluated on five real-world tasks."
+summary: "Dex-S0 is a general dexterous controller: an agentic model, a learned policy or a person sends a skill and two rough hand poses, and Dex-S0 turns them into precise wrist and finger actions. With GPT-6 Astra and Claude Opus, it raises success from 48% to 88% on pick-and-place and from 3% to 63% on tool use in simulation."
 links:
   - name: Paper
     url: https://arxiv.org/abs/2611.38281
