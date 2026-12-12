@@ -12,8 +12,6 @@ links:
     url: https://arxiv.org/abs/2611.38281
   - name: Project page
     url: https://dexs0.com/
-  - name: Blog post
-    url: /blog/duck-s0/
 media:
   video: "media/teaser.mp4"
   poster: "media/teaser.jpg"
